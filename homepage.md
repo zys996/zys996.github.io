@@ -47,10 +47,10 @@ Google Scholar: [Yusong Zhu](https://scholar.google.com/citations?user=abdQY_YAA
 
 **By topic:** Choose High-dimensional statistics, Sampling, or Model evaluation to show that topic's publications. Papers may belong to more than one topic. Selected and By date show all topic labels; By topic shows the chosen topic above the list. No publication counts are displayed.
 
-**By date:** All publications, grouped by year and ordered by their initial arXiv submission, newest first.
+**By date:** All publications, grouped by publication year (initial arXiv year for preprints) and ordered within each year by their initial arXiv submission, newest first.
 
 ## Sample-Optimal Estimation of the Fréchet Inception Distance
-**Preprint, 2026**
+**International Conference on Learning Representations (ICLR), 2027**
 
 **Topics:** High-dimensional statistics · Model evaluation
 
@@ -171,4 +171,4 @@ Advisors: Kevin Tian and Eric Price
 
 # Professional Service
 
-- **Conference Reviewer:** ICML 2026 (**Gold Reviewer**), FOCS 2026, and NeurIPS 2026.
+- **Conference Reviewer:** ITCS 2026, ICML 2026 (**Gold Reviewer**), FOCS 2026, NeurIPS 2026 (**Top Reviewer**), ICLR 2027, and STOC 2027.
