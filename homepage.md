@@ -44,6 +44,7 @@ Google Scholar: [Yusong Zhu](https://scholar.google.com/citations?user=abdQY_YAA
 1. Sample-Optimal Estimation of the Fréchet Inception Distance
 2. Total Variation Distance Estimation in Autoregressive Models
 3. High-Magnetization Sampling at Low Temperatures: Ising Models and Bayesian Sparse Linear Regression
+4. Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold
 
 **By topic:** Choose High-dimensional statistics, Sampling, or Model evaluation to show that topic's publications. Papers may belong to more than one topic. Selected and By date show all topic labels; By topic shows the chosen topic above the list. No publication counts are displayed.
 
@@ -57,6 +58,17 @@ Google Scholar: [Yusong Zhu](https://scholar.google.com/citations?user=abdQY_YAA
 [Paper](https://arxiv.org/abs/2610.07114) · [arXiv](https://arxiv.org/abs/2610.07114) · [Code](https://github.com/zys996/sample-optimal-fid-estimation)
 
 **Authors:** Ziyun Chen, Jerry Li, Kevin Tian, Yusong Zhu
+
+---
+
+## Posterior Sampling in Gaussian Mixture Models Beyond the Clusterability Threshold
+**Preprint, 2026**
+
+**Topics:** Sampling
+
+[Paper](https://arxiv.org/pdf/2612.29319) · [arXiv](https://arxiv.org/abs/2612.29319)
+
+**Authors:** Syamantak Kumar, Purnamrita Sarkar, Kevin Tian, Yusong Zhu
 
 ---
 
